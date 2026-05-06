@@ -1,0 +1,99 @@
+/* 🌌 Background */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(circle at top, #1f1c2c, #0f0f1a);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🧊 Glass Card */
+.card {
+  width: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+
+  text-align: center;
+  padding-bottom: 20px;
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+}
+
+/* 🐱 Image */
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+/* 📄 Content */
+.content {
+  padding: 20px;
+  color: #eaeaea;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+b {
+  color: #9f7aea;
+}
+
+/* 📝 Description */
+.desc {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+/* 🔘 Button */
+button {
+  margin-top: 18px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #7f5af0, #2cb67d);
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(127, 90, 240, 0.4);
+}
+
+/* ⏳ Loading */
+.loading {
+  padding: 40px;
+  color: #ddd;
+  font-size: 16px;
+}
